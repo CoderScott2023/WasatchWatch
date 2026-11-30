@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>October 2026 — Wasatch Watch</title>
+  <link rel="icon" type="image/png" href="/croppedmaps.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<nav class="ww-nav">
+  <a class="ww-nav__logo" href="../index.html">⬡ Wasatch Watch</a>
+  <button class="ww-nav__burger">☰</button>
+  <ul class="ww-nav__links">
+    <li><a href="../index.html">Home</a></li>
+    <li class="has-dropdown">
+      <a href="#">Data</a>
+      <ul class="ww-nav__dropdown">
+        <li><a href="../methodology.html">🔎 Methodology</a></li>
+        <li><a href="../repo.html">📂 Repository</a></li>
+        <li><a href="../monthlyreports.html">📋 Monthly Reports</a></li>
+      </ul>
+    </li>
+    <li class="has-dropdown">
+      <a href="#">About</a>
+      <ul class="ww-nav__dropdown">
+        <li><a href="../mission.html">🌍 The Mission</a></li>
+      </ul>
+    </li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="ww-hero">
+  <img class="ww-hero__img" src="../IMG_2276.jpg" alt="Wasatch Mountains">
+  <div class="ww-hero__overlay"></div>
+  <div class="ww-hero__content">
+    <div class="ww-hero__label">Monthly Report · Issue 11</div>
+    <h1 class="ww-hero__title">October 2026</h1>
+    <p class="ww-hero__sub">Vegetation dynamics across the Wasatch Front</p>
+    <p class="ww-hero__sub">By Scott Vars</p>
+    <p class="ww-hero__sub">Published November 29, 2026</p>
+  </div>
+</div>
+
+<div class="ww-container">
+
+  <div class="ww-stats">
+    <div class="ww-stat">
+      <span class="ww-stat__label">Month-over-Month</span>
+      <span class="ww-stat__value ww-stat__value--up">↑ NDVI</span>
+      <span class="ww-stat__note">September 2026 → October 2026 · +0.0269</span>
+    </div>
+    <div class="ww-stat">
+      <span class="ww-stat__label">Year-over-Year</span>
+      <span class="ww-stat__value ww-stat__value--up">↑ NDVI</span>
+      <span class="ww-stat__note">October 2025 → October 2026 · +0.0650</span>
+    </div>
+    <div class="ww-stat">
+      <span class="ww-stat__label">Primary Driver</span>
+      <span class="ww-stat__value ww-stat__value--sm">Fall Rain Green-Up</span>
+      <span class="ww-stat__note">October rainfall reversed the usual fall decline across the north and center, while the southeast kept shutting down.</span>
+    </div>
+  </div>
+
+  <div class="ww-section">
+    <div class="ww-section__tag">Current Month</div>
+    <h2>October 2026 NDVI</h2>
+    <p>This map shows the raw vegetation index across the Wasatch Front for October 2026. The divide between the higher elevation, mountainous regions and the lower elevation or urban regions is still there, but it has shifted a bit from last month. The greenest part of the scene is now the north and center, where most of the high country sits somewhere in the 0.3-0.45 range, with a handful of scattered pixels near the top center still reaching 0.5-0.6. The southern half of the scene is noticeably lower, with most of it sitting around 0.1-0.2, and a stretch along the bottom center dropping to around 0.05-0.1. The lake values (Great Salt Lake and Utah Lake) sit at 0, as normal. The surprising thing here is that the north and center actually look a little greener than they did in September, which is not something you'd usually expect heading into late fall.</p>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">NDVI — October 2026</span>
+        <span class="ww-badge ww-badge--ndvi">Raw NDVI</span>
+      </div>
+      <img src="../report_picture/oct26/rp_10_2026.png" alt="October 2026 NDVI Map">
+      <div class="ww-map-card__caption">Landsat 8 median composite · 5.5km resolution · Wasatch Front bounding region</div>
+    </div>
+  </div>
+
+  <div class="ww-section">
+    <div class="ww-section__tag">Seasonal Anomaly</div>
+    <h2>October 2026 Compared to Historical Octobers</h2> <!-- +0.0111 -->
+    <p>NDVI was slightly above average for October 2026, with a scene-mean anomaly of about +0.0111 relative to the historical October mean. That is a big swing from September's -0.0658, and it's the first above-average month since August's +0.0210. Since this is a deseasonalized map, the typical fall decline is already accounted for, so this means October held up better than a normal October would. Looking at where the color actually is on the map, the light blue is spread across the north and northeast of the scene, mostly in the +0.05 to +0.15 range, while the south and southeast lean red at around -0.05 to -0.15, along with a small cluster of stronger red in the northwest corner. It's also worth noting that the darkest blue on the map sits right over the Great Salt Lake and Utah Lake, so some of that +0.0111 is coming from lake pixels that should be disregarded (more on that below). Without them, the scene mean would likely be closer to zero, but the north-south split would still be there.</p>
+    <p>The most likely explanation is rain. October 2026 was a wet month across the region, which is consistent with the El Niño conditions forecast for the Western United States, and the timing lines up well with the greening in the north and center. This does seem to contradict what I said last month, that rain doesn't reverse senescence. I think the answer is that it depends on what kind of vegetation we're talking about. The deciduous high-country vegetation (aspen, scrub oak, etc.) that started shutting down early in September isn't coming back, and that is probably part of what the red in the south and southeast is showing. But grasses and other cool-season vegetation, like cheatgrass, can green up quickly after fall rain, and that is likely what is driving the blue. So it's not that the season restarted, it's that a different set of vegetation is responding to the moisture while the rest of it continues its fall transition.</p>
+    <p>It is also worth pointing out how strange this year has been. Every month since June has flipped direction from the one before it: an early peak in June, a drop in July, a monsoon bump in August, a sharp drop in September, and now a rain-driven bump in October. Each of these lines up with a weather event (early snowmelt, summer drought stress, monsoon rains, early senescence, fall rain), which suggests that vegetation this year is reacting very quickly to short-term moisture rather than following the usual seasonal curve. That makes sense for a year with record-low snowpack, since there isn't much deep soil moisture to smooth things out, so whatever falls from the sky that month shows up almost immediately.</p>
+
+    <div class="ww-callout">
+      <div class="ww-callout__label">Key Finding</div>
+      <p>A modest rebound in vegetation across the north and center of the Wasatch Front in October 2026, likely driven by fall rainfall greening up grasses and other cool-season vegetation, while the southern part of the scene continued its fall decline.</p>
+    </div>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">Anomaly Map — October 2026</span>
+        <span class="ww-badge ww-badge--up">↑ Net Increase</span>
+      </div>
+      <img src="../report_picture/oct26/rp_10_2026_anom.png" alt="October 2026 Seasonal Anomaly Map">
+      <div class="ww-map-card__caption">Blue = NDVI increase · Red = NDVI decrease · Values represent absolute NDVI change</div>
+    </div>
+  </div>
+
+
+
+
+  <div class="ww-section">
+    <div class="ww-section__tag">Month-over-Month</div>
+    <h2>Change from September 2026</h2> <!-- +0.0269 -->
+    <p>NDVI increased from September to October 2026, with a mean change of +0.0269 across the Wasatch Front region. That only gets back about a quarter of September's -0.1048 drop, but any increase at all is unusual for this time of year, since October typically continues the steep fall decline that starts in August and September. The difference map shows where the gains are: a broad area of light blue across the center and north of the scene, mostly around +0.1 to +0.2, with some stronger pixels in the center reaching +0.3 to +0.4. The southeast, on the other hand, is mostly red, with some pixels dropping to -0.3 to -0.5, so the decline from September is still continuing there. This matches the split from the anomaly section pretty well. The dark blue clusters in the center-west and along the left edge sit over the Great Salt Lake, so those should be disregarded (see below).</p>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">Difference Map — September 2026 → October 2026</span>
+        <span class="ww-badge ww-badge--up">↑ Net Increase</span>
+      </div>
+      <img src="../report_picture/oct26/rp_10_2026_diff.png" alt="September 2026 to October 2026 Difference Map">
+      <div class="ww-map-card__caption">Blue = NDVI increase · Red = NDVI decrease · Values represent absolute NDVI change</div>
+    </div>
+
+    <div class="ww-callout ww-callout--warn">
+      <div class="ww-callout__label">Remote Sensing Artifacts</div>
+      <p>Any sharp isolated changes over the open water of the Great Salt Lake, Bear Lake, or Utah Lake are likely remote sensing artifacts and should be disregarded. They are generally not real readings; when cross-checked against the raw NDVI maps, the lake pixels did not meaningfully change.</p>
+    </div>
+  </div>
+
+  <div class="ww-section">
+    <div class="ww-section__tag">Year-over-Year</div>
+    <h2>October 2026 vs. October 2025</h2> <!-- +0.0650 -->
+    <p>Compared to October 2025, NDVI is up quite a bit, with a mean change of +0.0650 across the Wasatch Front. Most of the map is blue, especially across the north, northeast, and center, where a lot of pixels are in the +0.1 to +0.3 range. The south and the northwest corner lean slightly red, but not by much. As always, the strong blue in the west-center sits along the Great Salt Lake, so that is most likely an artifact. Even setting that aside, this is a pretty clear result. Last month, September 2026 was basically even with September 2025, which suggested both years were running below the historical average. October breaks that pattern, which points to this October being wetter than last October, and lines up with last year also being a dry year. So this increase is less about 2026 being a good year for vegetation and more about this October specifically getting the rain that last October didn't.</p>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">Difference Map — October 2025 → October 2026</span>
+        <span class="ww-badge ww-badge--up">↑ Net Increase</span>
+      </div>
+      <img src="../report_picture/oct26/rp_10_2026_diff25.png" alt="October 2025 to October 2026 Difference Map">
+      <div class="ww-map-card__caption">Blue = NDVI increase · Red = NDVI decrease · Values represent absolute NDVI change</div>
+    </div>
+  </div>
+
+
+  
+  <div class="ww-section">
+    <div class="ww-section__tag">NDVI Trends</div>
+    <h2>The Updated NDVI Trends Graphs</h2>
+    <p>Looking at the updated NDVI trends, October 2026 bumps back up from September, rising from a z-score of roughly 0 to about 0.3. In nearly every other year in the 2013-2026 record, October comes in lower than September, so this is a pretty unusual move. It also continues the zig-zag pattern that has defined 2026: up in June, down in July, up in August, down in September, and up again in October. Last month, the forecast was that the high country would keep declining at a normal or slightly faster than normal pace into October. That did happen in parts of the scene, mainly the southeast, but the rain-driven green-up across the north and center was enough to outweigh it. Going into November, I'd expect the decline to resume as temperatures drop and snow starts to show up at higher elevations, since even cool-season grasses can only take advantage of the rain for so long. But given how this year has gone, I wouldn't be surprised if November does something unexpected too, especially if the El Niño conditions keep the moisture coming.</p>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">NDVI Trends Graph: 2013-2026</span>
+        <span class="ww-badge ww-badge--yoy">NDVI Trend Graph</span>
+      </div>
+      <img src="../report_picture/oct26/rp_trends_26.png" alt="NDVI Trends Graph: 2013-2026">
+      <div class="ww-map-card__caption">A z-score below -0.5 is considered a winter month.</div>
+    </div>
+  </div>
+
+
+  <hr class="ww-divider">
+
+    <div class="ww-conclusion">
+    <h3>Summary</h3>
+    <p>October 2026 bucks the usual fall decline. NDVI across the Wasatch Front rose +0.0269 month-over-month from September, and the scene-mean anomaly climbed to +0.0111 against the 2013-2026 historical October mean, up from -0.0658 in September. Year-over-year, the scene is up +0.0650 from October 2025, after September was essentially flat against last year. The gains are not spread evenly, though. The north and center of the scene greened up, while the south and southeast continued to decline, and part of the headline increase comes from lake pixels over the Great Salt Lake and Utah Lake that should be disregarded.</p>
+    <p>The leading explanation is fall rainfall, consistent with the El Niño conditions forecast for the Western United States. Rain doesn't reverse senescence in the deciduous high-country vegetation that started shutting down early in September, and that decline appears to be continuing in the southeast. But grasses and other cool-season vegetation can green up quickly after fall rain, which likely explains the gains in the north and center. October also continues the zig-zag that has defined 2026, with each month since June flipping direction in response to that month's weather. With record-low snowpack and little deep soil moisture to smooth things out, vegetation this year seems to be reacting almost immediately to short-term moisture. November should show whether the decline resumes as temperatures drop, or whether continued rain keeps the zig-zag going.</p>
+  </div>
+
+  <div class="ww-callout ww-callout--note">
+    <div class="ww-callout__label">Methodological Note</div>
+    <p>NDVI values derived from Landsat 8 TOA median composites at 5.5km resolution. Difference maps computed from raw NDVI prior to any normalization. Historical comparisons use the 2013–2026 Landsat archive.</p>
+  </div>
+
+  <div class="ww-footnotes">
+    <h4>Data Sources</h4>
+    <p>Landsat 8/9 imagery courtesy of the U.S. Geological Survey via Google Earth Engine.</p>
+    <p>NOAA National Centers for Environmental Information, Monthly Climate Reports and drought summaries.</p>
+  </div>
+
+</div>
+
+<footer class="ww-footer">
+  © 2025-2026 <a href="../index.html">Wasatch Watch</a> · Protecting the Future of the Wasatch
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
