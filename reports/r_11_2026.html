@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>November 2026 — Wasatch Watch</title>
+  <link rel="icon" type="image/png" href="/croppedmaps.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<nav class="ww-nav">
+  <a class="ww-nav__logo" href="../index.html">⬡ Wasatch Watch</a>
+  <button class="ww-nav__burger">☰</button>
+  <ul class="ww-nav__links">
+    <li><a href="../index.html">Home</a></li>
+    <li class="has-dropdown">
+      <a href="#">Data</a>
+      <ul class="ww-nav__dropdown">
+        <li><a href="../methodology.html">🔎 Methodology</a></li>
+        <li><a href="../repo.html">📂 Repository</a></li>
+        <li><a href="../monthlyreports.html">📋 Monthly Reports</a></li>
+      </ul>
+    </li>
+    <li class="has-dropdown">
+      <a href="#">About</a>
+      <ul class="ww-nav__dropdown">
+        <li><a href="../mission.html">🌍 The Mission</a></li>
+      </ul>
+    </li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="ww-hero">
+  <img class="ww-hero__img" src="../IMG_2276.jpg" alt="Wasatch Mountains">
+  <div class="ww-hero__overlay"></div>
+  <div class="ww-hero__content">
+    <div class="ww-hero__label">Monthly Report · Issue 12</div>
+    <h1 class="ww-hero__title">November 2026</h1>
+    <p class="ww-hero__sub">Vegetation dynamics across the Wasatch Front</p>
+    <p class="ww-hero__sub">By Scott Vars</p>
+    <p class="ww-hero__sub">Published December 20, 2026</p>
+  </div>
+</div>
+
+<div class="ww-container">
+
+  <div class="ww-stats">
+    <div class="ww-stat">
+      <span class="ww-stat__label">Month-over-Month</span>
+      <span class="ww-stat__value ww-stat__value--down">↓ NDVI</span>
+      <span class="ww-stat__note">October 2026 → November 2026 · -0.0916</span>
+    </div>
+    <div class="ww-stat">
+      <span class="ww-stat__label">Year-over-Year</span>
+      <span class="ww-stat__value ww-stat__value--down">↓ NDVI</span>
+      <span class="ww-stat__note">November 2025 → November 2026 · -0.0565</span>
+    </div>
+    <div class="ww-stat">
+      <span class="ww-stat__label">Primary Driver</span>
+      <span class="ww-stat__value ww-stat__value--sm">Seasonal Decline</span>
+      <span class="ww-stat__note">The expected late-fall decline, led by the high country as temperatures dropped and snow started to show up at higher elevations.</span>
+    </div>
+  </div>
+
+  <div class="ww-section">
+    <div class="ww-section__tag">Current Month</div>
+    <h2>November 2026 NDVI</h2>
+    <p>This map shows the raw vegetation index across the Wasatch Front for November 2026. The whole scene has dropped quite a bit from October, and the divide between the higher elevation and lower elevation regions has essentially flipped. The high country across the north, center, and east, which was the greenest part of the scene last month, is now the lowest, with most of it sitting around 0.02-0.08. The greenest part of the scene is now the lower elevation areas along the west and southwest, mostly in the 0.15-0.3 range, with a few scattered pixels reaching 0.35-0.4. The lake values (Great Salt Lake and Utah Lake) sit at 0, as normal. This flip is pretty typical for this time of year, since snow at higher elevations pushes NDVI toward zero well before the valleys and foothills finish shutting down.</p>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">NDVI — November 2026</span>
+        <span class="ww-badge ww-badge--ndvi">Raw NDVI</span>
+      </div>
+      <img src="../report_picture/nov26/rp_11_2026.png" alt="November 2026 NDVI Map">
+      <div class="ww-map-card__caption">Landsat 8 median composite · 5.5km resolution · Wasatch Front bounding region</div>
+    </div>
+  </div>
+
+  <div class="ww-section">
+    <div class="ww-section__tag">Seasonal Anomaly</div>
+    <h2>November 2026 Compared to Historical Novembers</h2> <!-- -0.0328 -->
+    <p>NDVI was slightly below average for November 2026, with a scene-mean anomaly of about -0.0328 relative to the historical November mean. That is a step down from October's +0.0111, but it is still a fairly small anomaly. Since this is a deseasonalized map, the typical late-fall decline is already accounted for, so this means November came in just a little lower than a normal November. Most of the scene is light red, in the -0.05 to -0.1 range, with the strongest red concentrated in the north-center high country at around -0.15 to -0.3. The west edge of the scene leans slightly blue. As usual, the dark blue sits right over the Great Salt Lake and Utah Lake, so that should be disregarded (more on that below). Without the lake pixels, the scene mean would likely be a bit more negative.</p>
+    <p>The most likely explanation is that the high country is simply further into winter than it usually is by November, whether that is from earlier snow cover or vegetation that already shut down early this year. The red lining up with the higher elevations in the north-center supports that. The cool-season grasses that drove last month's green-up seem to have mostly faded as well, which is about what I expected.</p>
+    <p>November also follows the zig-zag from the last few months, since it went down after October went up. That said, this one is less of a surprise. November is almost always a big drop, so this looks more like the normal seasonal curve taking over again than a reaction to any one weather event.</p>
+
+    <div class="ww-callout">
+      <div class="ww-callout__label">Key Finding</div>
+      <p>A nominal late-fall decline in vegetation across the Wasatch Front in November 2026, led by the high country in the north and center, with the scene coming in slightly below the historical November average.</p>
+    </div>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">Anomaly Map — November 2026</span>
+        <span class="ww-badge ww-badge--down">↓ Net Decrease</span>
+      </div>
+      <img src="../report_picture/nov26/rp_11_2026_anom.png" alt="November 2026 Seasonal Anomaly Map">
+      <div class="ww-map-card__caption">Blue = NDVI increase · Red = NDVI decrease · Values represent absolute NDVI change</div>
+    </div>
+  </div>
+
+
+
+
+  <div class="ww-section">
+    <div class="ww-section__tag">Month-over-Month</div>
+    <h2>Change from October 2026</h2> <!-- -0.0916 -->
+    <p>NDVI decreased from October to November 2026, with a mean change of -0.0916 across the Wasatch Front region. That is a pretty normal drop for this time of year, and it erases all of October's +0.0269 gain and then some. The difference map shows that most of the decline is in the north, center, and northeast, where a lot of pixels are in the -0.2 to -0.4 range, with a few near the top center reaching -0.5 to -0.6. This lines up with the same high country that greened up last month. The southeast is lighter red, mostly around -0.05 to -0.15, and the west and southwest are close to zero. The blue cluster in the center-west sits over the Great Salt Lake, so that should be disregarded (see below).</p>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">Difference Map — October 2026 → November 2026</span>
+        <span class="ww-badge ww-badge--down">↓ Net Decrease</span>
+      </div>
+      <img src="../report_picture/nov26/rp_11_2026_diff.png" alt="October 2026 to November 2026 Difference Map">
+      <div class="ww-map-card__caption">Blue = NDVI increase · Red = NDVI decrease · Values represent absolute NDVI change</div>
+    </div>
+
+    <div class="ww-callout ww-callout--warn">
+      <div class="ww-callout__label">Remote Sensing Artifacts</div>
+      <p>Any sharp isolated changes over the open water of the Great Salt Lake, Bear Lake, or Utah Lake are likely remote sensing artifacts and should be disregarded. They are generally not real readings; when cross-checked against the raw NDVI maps, the lake pixels did not meaningfully change.</p>
+    </div>
+  </div>
+
+  <div class="ww-section">
+    <div class="ww-section__tag">Year-over-Year</div>
+    <h2>November 2026 vs. November 2025</h2> <!-- -0.0565 -->
+    <p>Compared to November 2025, NDVI is down, with a mean change of -0.0565 across the Wasatch Front. Most of the map is light red, mostly in the -0.05 to -0.15 range, with some stronger red in the north-center at around -0.2 to -0.4. As always, the strong blue in the west-center and the south-center sits over the Great Salt Lake and Utah Lake, so that is most likely an artifact. Last month was well above October 2025, so this is a reversal, but given that both years have been dry, it is probably more about the timing of snow and senescence in the high country than any real difference in how healthy the vegetation is.</p>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">Difference Map — November 2025 → November 2026</span>
+        <span class="ww-badge ww-badge--down">↓ Net Decrease</span>
+      </div>
+      <img src="../report_picture/nov26/rp_11_2026_diff25.png" alt="November 2025 to November 2026 Difference Map">
+      <div class="ww-map-card__caption">Blue = NDVI increase · Red = NDVI decrease · Values represent absolute NDVI change</div>
+    </div>
+  </div>
+
+
+  
+  <div class="ww-section">
+    <div class="ww-section__tag">NDVI Trends</div>
+    <h2>The Updated NDVI Trends Graphs</h2>
+    <p>Looking at the updated NDVI trends, November 2026 drops sharply from October, falling from a z-score of about 0.3 to roughly -0.7. That puts it below the -0.5 threshold, so November is officially the first winter month of the 2026-2027 season. This is in line with most other years in the 2013-2026 record, where November is typically the month that crosses into winter. Last month, I expected the decline to resume in November as temperatures dropped and snow started to show up at higher elevations, and that is pretty much what happened. Going into December, I'd expect NDVI to keep declining toward the usual winter lows, with the amount of snow cover being the main thing to watch, especially if the El Niño conditions bring a wetter winter than last year.</p>
+
+    <div class="ww-map-card">
+      <div class="ww-map-card__header">
+        <span class="ww-map-card__title">NDVI Trends Graph: 2013-2026</span>
+        <span class="ww-badge ww-badge--yoy">NDVI Trend Graph</span>
+      </div>
+      <img src="../report_picture/nov26/rp_trends_26.png" alt="NDVI Trends Graph: 2013-2026">
+      <div class="ww-map-card__caption">A z-score below -0.5 is considered a winter month.</div>
+    </div>
+  </div>
+
+
+  <hr class="ww-divider">
+
+    <div class="ww-conclusion">
+    <h3>Summary</h3>
+    <p>November 2026 shows the expected late-fall decline. NDVI across the Wasatch Front fell -0.0916 month-over-month from October, and the scene-mean anomaly dropped to -0.0328 against the 2013-2026 historical November mean, down from +0.0111 in October. Year-over-year, the scene is down -0.0565 from November 2025, after October was well above last year. Most of the decline is concentrated in the high country across the north and center, while the lower elevation areas along the west and southwest held up better, and the lake pixels over the Great Salt Lake and Utah Lake should be disregarded.</p>
+    <p>The leading explanation is the normal seasonal transition into winter, with snow and senescence pushing the high country toward zero while the valleys and foothills lag behind. The cool-season green-up from October appears to have mostly faded. With a z-score of roughly -0.7, November is the first winter month of the season, which is typical. December should show how quickly the scene reaches its winter lows, and whether El Niño moisture brings more snow cover than last year.</p>
+  </div>
+
+  <div class="ww-callout ww-callout--note">
+    <div class="ww-callout__label">Methodological Note</div>
+    <p>NDVI values derived from Landsat 8 TOA median composites at 5.5km resolution. Difference maps computed from raw NDVI prior to any normalization. Historical comparisons use the 2013–2026 Landsat archive.</p>
+  </div>
+
+  <div class="ww-footnotes">
+    <h4>Data Sources</h4>
+    <p>Landsat 8/9 imagery courtesy of the U.S. Geological Survey via Google Earth Engine.</p>
+    <p>NOAA National Centers for Environmental Information, Monthly Climate Reports and drought summaries.</p>
+  </div>
+
+</div>
+
+<footer class="ww-footer">
+  © 2025-2026 <a href="../index.html">Wasatch Watch</a> · Protecting the Future of the Wasatch
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
